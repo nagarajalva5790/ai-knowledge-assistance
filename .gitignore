@@ -1,0 +1,53 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+build/
+dist/
+.eggs/
+.eggs-cache/
+pip-wheel-metadata/
+coverage/
+htmlcov/
+.tox/
+.pytest_cache/
+.mypy_cache/
+.vscode/
+.idea/
+*.log
+*.sqlite3
+*.db
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log
+*.pot
+*.mo
+*.tmp
+*.swp
+# Qdrant local storage (if created by user)
+qdrant_storage/
+# Mac/Windows metadata
+
+# Session state and copilot session artifacts
+C:/Users/*/.copilot/
+
+# JetBrains
+*.iml
+out/
+
+# Visual Studio Code workspace
+.vscode/
+
+# Python virtual environment
+.venv/
+
+# Node modules (if any front-end added)
+node_modules/
+
+# pytest cache
+.pytest_cache/
